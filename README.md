@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0f172a,100:2563eb&text=Miguel%20Le%C3%B3n&fontColor=ffffff&fontSize=46&desc=Desarrollador%20web%20%C2%B7%20Paraguay&descAlignY=72&animation=fadeIn" alt="Miguel León, desarrollador web en Paraguay" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:0f172a,100:2563eb&text=Miguel%20Le%C3%B3n&fontColor=ffffff&fontAlignY=34&fontSize=46&desc=Desarrollador%20web%20%C2%B7%20Paraguay&descAlignY=52&animation=fadeIn" alt="Miguel León, desarrollador web en Paraguay" />
 </p>
 
 <p align="center">
@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=php,laravel,js,nodejs,python,react,tailwind,wordpress,mysql,postgres,supabase,githubactions&perline=12" alt="PHP, Laravel, JavaScript, Node.js, Python, React, Tailwind, WordPress, MySQL, PostgreSQL, Supabase, GitHub Actions" />
+  <img src="https://skillicons.dev/icons?i=php,laravel,tailwind,wordpress,js,react,mysql,postgres,supabase,githubactions&perline=10" alt="PHP, Laravel, JavaScript, React, Tailwind, WordPress, MySQL, PostgreSQL, Supabase, GitHub Actions" />
 </p>
 
 Más de 8 años haciendo webs, sistemas de gestión e integraciones. Hoy hago sitios y herramientas que resuelven cosas concretas: comparar precios, encontrar promos bancarias, ver la cartelera del cine. También juegos para el navegador. Abierto a trabajo y a proyectos web para negocios.
