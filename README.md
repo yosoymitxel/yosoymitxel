@@ -1,67 +1,86 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:0f172a,100:2563eb&text=Miguel%20Le%C3%B3n&fontColor=ffffff&fontAlignY=34&fontSize=46&desc=Desarrollador%20web%20%C2%B7%20Paraguay&descAlignY=52&animation=fadeIn" alt="Miguel León, desarrollador web en Paraguay" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="capturas/portada-oscuro.webp">
+  <img src="capturas/portada-claro.webp" alt="Miguel León, desarrollador web en Paraguay" width="100%">
+</picture>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=2563EB&center=true&vCenter=true&width=520&lines=Webs+para+negocios+locales;Scrapers+de+precios+y+promos;Juegos+para+el+navegador" alt="Webs para negocios, scrapers y juegos" />
-</p>
+Más de 8 años haciendo webs, sistemas de gestión e integraciones, sobre todo con PHP, Laravel y JavaScript. En diciembre de 2026 me recibí de Ingeniería Informática en la UNIDA. Abierto a trabajo y a proyectos web para negocios.
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=php,laravel,tailwind,wordpress,js,react,mysql,postgres,supabase,githubactions&perline=10" alt="PHP, Laravel, JavaScript, React, Tailwind, WordPress, MySQL, PostgreSQL, Supabase, GitHub Actions" />
-</p>
+[LinkedIn](https://www.linkedin.com/in/yosoymitxel) · [Juegos en itch.io](https://yosoymitxel.itch.io/) · [Artículos en Medium](https://medium.com/@yosoymitxel)
 
-Más de 8 años haciendo webs, sistemas de gestión e integraciones. Hoy hago sitios y herramientas que resuelven cosas concretas: comparar precios, encontrar promos bancarias, ver la cartelera del cine. También juegos para el navegador. Abierto a trabajo y a proyectos web para negocios.
-
-## 💼 Experiencia
-
-| Puesto | Empresa | Tiempo | Qué hice |
-|---|---|---|---|
-| Desarrollador web | **Nosotros S.A.** | 2024 – 2026 | Desarrollo y mantenimiento de sitios de bancos, concesionarias y marcas de consumo |
-| Desarrollador web | **Bristol S.A.** | 1 año 11 meses | ABMs de gestión interna, integración con Mifactura y SAP por API, crons y análisis de datos |
-| Desarrollador web | **Sercon** | 2 años 9 meses | Landing pages, ABMs de gestión interna y aplicaciones web |
-| Desarrollador WordPress | **ITPorã** | 3 meses | Sitios y landings con WordPress, WooCommerce y Elementor |
-| Desarrollador web | **Freelance** | 4 años | Aplicaciones web a medida |
-
-🎓 **Ingeniería Informática, UNIDA** · tesis 2026: *ExcedentMarket*, marketplace B2B de economía circular.
-
-<p>
-  <a href="https://www.linkedin.com/in/yosoymitxel"><img src="https://img.shields.io/badge/LinkedIn-yosoymitxel-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-</p>
-
-## 🇵🇾 Herramientas para Paraguay
-
-| Proyecto | Qué hace | Stack |
-|---|---|---|
-| **[Panel](https://yosoymitxel.github.io/Web-scrapping/)** · [repo](https://github.com/yosoymitxel/Web-scrapping) | Precios en tiendas con seguimiento y avisos push, juegos gratis, dólar en ₲ | JS · Supabase · Actions |
-| **[PromoScraper PY](https://yosoymitxel.github.io/promociones-tarjetas-bancos-paraguay-py/)** · [repo](https://github.com/yosoymitxel/promociones-tarjetas-bancos-paraguay-py) | Promos y cuotas de bancos y billeteras en un buscador, con calendario y mapa | Python · Playwright · React |
-| **[Cines PY](https://yosoymitxel.github.io/cines.com.py/)** · [repo](https://github.com/yosoymitxel/cines.com.py) | Cartelera, salas y horarios; HTML estático con SEO por película y sala | Node.js · Pages |
-| **[Compra](https://yosoymitxel.github.io/calculadora-para-descuentos/)** · [repo](https://github.com/yosoymitxel/calculadora-para-descuentos) | Lista de compras y calculadora con descuentos bancarios | JS · Supabase |
-
-## 🎮 Juegos
+## Herramientas para Paraguay
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://yosoymitxel.github.io/KureiChaosChess/"><img src="https://raw.githubusercontent.com/yosoymitxel/KureiChaosChess/main/docs/img/partida.jpg" alt="Partida de Kure'i Chaos Chess" /></a>
-      <br/><b>Kure'i Chaos Chess</b> · <a href="https://yosoymitxel.github.io/KureiChaosChess/">jugar</a> · <a href="https://yosoymitxel.itch.io/kurei-chaos-chess">itch.io</a> · <a href="https://github.com/yosoymitxel/KureiChaosChess">repo</a>
-      <br/>Roguelike de ajedrez: cada piso cambia las reglas, 7 jefes y 28 minijuegos.
+      <a href="https://yosoymitxel.github.io/Web-scrapping/"><img src="capturas/panel.webp" alt="Resultados de monitores con precios de varias tiendas"></a><br>
+      <b><a href="https://yosoymitxel.github.io/Web-scrapping/">Mbovypa</a></b> · <a href="https://github.com/yosoymitxel/Web-scrapping">código</a><br>
+      Busca un producto en más de 20 tiendas a la vez, sigue su precio y avisa cuando baja.
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/yosoymitxel/fossilis"><img src="https://raw.githubusercontent.com/yosoymitxel/fossilis/main/docs/evidencia/juego/edge-juego-768.png" alt="Tablero de Fossilis" /></a>
-      <br/><b>Fossilis</b> · <a href="https://github.com/yosoymitxel/fossilis">repo</a>
-      <br/>Adaptación web del juego de mesa, con bots.
+      <a href="https://yosoymitxel.github.io/promociones-tarjetas-bancos-paraguay-py/"><img src="capturas/promos.webp" alt="Buscador de promociones bancarias con filtros"></a><br>
+      <b><a href="https://yosoymitxel.github.io/promociones-tarjetas-bancos-paraguay-py/">Hoy con Tarjeta</a></b> · <a href="https://github.com/yosoymitxel/promociones-tarjetas-bancos-paraguay-py">código</a><br>
+      Junta las promos y cuotas de seis bancos y billeteras, con calendario y mapa.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://yosoymitxel.github.io/calculadora-para-descuentos/"><img src="capturas/compra.webp" alt="Lista de compras agrupada por rubro"></a><br>
+      <b><a href="https://yosoymitxel.github.io/calculadora-para-descuentos/">Compra</a></b> · <a href="https://github.com/yosoymitxel/calculadora-para-descuentos">código</a><br>
+      Lista de súper y calculadora que aplica el descuento de tu tarjeta. Anda sin internet.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://yosoymitxel.github.io/cines.com.py/"><img src="capturas/cines.webp" alt="Portada de la cartelera de cines"></a><br>
+      <b><a href="https://yosoymitxel.github.io/cines.com.py/">Cines PY</a></b> · <a href="https://github.com/yosoymitxel/cines.com.py">código</a><br>
+      Cartelera, salas y horarios de todo el país en páginas estáticas que se rehacen cada seis horas.
     </td>
   </tr>
 </table>
 
-**[Piel de Cloro](https://github.com/yosoymitxel/piel-de-cloro)**: terror y deducción en un búnker; decidís quién entra y quién está infectado.
+## Juegos para el navegador
 
-## 🧰 Otros
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://yosoymitxel.github.io/KureiChaosChess/"><img src="capturas/kurei.webp" alt="Partida con agujeros en el tablero y cartas en la mano"></a><br>
+      <b><a href="https://yosoymitxel.github.io/KureiChaosChess/">Kure'i Chaos Chess</a></b> · <a href="https://github.com/yosoymitxel/KureiChaosChess">código</a><br>
+      Ajedrez roguelike: cada piso cambia las reglas. Siete jefes y 28 minijuegos.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://yosoymitxel.github.io/nakasthu/"><img src="capturas/nakasthu.webp" alt="Consola del juego en la ruta de la Orden"></a><br>
+      <b><a href="https://yosoymitxel.github.io/nakasthu/">Nakasthu</a></b> · <a href="https://github.com/yosoymitxel/nakasthu">código</a><br>
+      Controlás la entrada a un bastión desde una terminal: escaneás, interrogás y decidís quién pasa.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://yosoymitxel.itch.io/fossilis-expedition"><img src="capturas/fossilis.webp" alt="Tablero de losetas de arena, arcilla y piedra"></a><br>
+      <b><a href="https://yosoymitxel.itch.io/fossilis-expedition">Fossilis</a></b> · <a href="https://github.com/yosoymitxel/fossilis">código</a><br>
+      Adaptación del juego de mesa de David Díaz, para 2 a 5 personas o bots.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://yosoymitxel.github.io/piel-de-cloro/"><img src="capturas/piel-de-cloro.webp" alt="Interrogatorio a una persona en el puesto de control"></a><br>
+      <b><a href="https://yosoymitxel.github.io/piel-de-cloro/">Piel de Cloro</a></b> · <a href="https://github.com/yosoymitxel/piel-de-cloro">código</a><br>
+      Terror en un búnker: revisás a cada persona y decidís si está infectada.
+    </td>
+  </tr>
+</table>
 
-- **[Kit de revisión de tesis](https://github.com/yosoymitxel/kit-revision-tesis)**: revisa un .docx antes de entregarlo (citas, referencias huérfanas, párrafos copiados).
-- **[Libro Search](https://yosoymitxel.github.io/libro-search/)**: buscador de libros en varias fuentes.
-- **[scPHP](https://github.com/yosoymitxel/scPHP)** y **[DevBrary](https://github.com/yosoymitxel/devbrary-js-test-library)**: mis librerías de utilidades para PHP y jQuery.
+## Otros proyectos
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:2563eb,100:0f172a&section=footer" alt="" />
-</p>
+- [MultiTubeMP3](https://github.com/yosoymitxel/multitubemp3): arma una cola con varios videos o playlists y baja el audio. Laravel y Docker.
+- [Kit de revisión de tesis](https://github.com/yosoymitxel/kit-revision-tesis): encuentra citas sueltas, referencias huérfanas y párrafos copiados en un .docx. Python.
+- [Libro Search](https://github.com/yosoymitxel/libro-search): busca un libro en catálogos abiertos y en ocho sitios más.
+- [Terrario de isópodos](https://yosoymitxel.github.io/Pruebas-gaming/games/terrario-isopodos/): juego 3D hecho con [mi plantilla para juegos web](https://github.com/yosoymitxel/Pruebas-gaming).
+- [scPHP](https://github.com/yosoymitxel/scphp-library), [DevBrary](https://github.com/yosoymitxel/devbrary-js-test-library) y [utilidades para ScriptCase](https://github.com/yosoymitxel/utilidades-para-scriptcase): funciones que fui juntando en el trabajo.
+
+## Experiencia
+
+- **Nosotros S.A.** (2024 a 2026): desarrollo y mantenimiento de sitios de bancos, concesionarias y marcas de consumo.
+- **Bristol S.A.** (1 año y 11 meses): sistemas de gestión interna, integraciones por API con SAP y Mifactura, tareas programadas y análisis de datos.
+- **Sercon** (2 años y 9 meses): landings, sistemas de gestión interna y aplicaciones web.
+- **ITPorã** (3 meses): sitios con WordPress, WooCommerce y Elementor.
+- **Freelance** (4 años): aplicaciones web a medida.
+
+Mi tesis fue ExcedentMarket, un marketplace para que las empresas vendan sus excedentes industriales.
+
+**Con qué trabajo:** PHP, Laravel, WordPress, ScriptCase, JavaScript, React, Vue, Tailwind, MySQL, PostgreSQL, Supabase, Docker y GitHub Actions.
